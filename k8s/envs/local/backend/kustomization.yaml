@@ -13,7 +13,7 @@ images:
   newTag: 8042c38
 - name: re5nardo/matchmaking-server
   newName: re5nardo/matchmaking-server
-  newTag: ed7b970
+  newTag: 45aa9d3
 - name: re5nardo/room-server
   newName: re5nardo/room-server
   newTag: 8042c38
