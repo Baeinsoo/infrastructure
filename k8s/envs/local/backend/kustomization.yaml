@@ -10,7 +10,7 @@ images:
   newTag: 8042c38
 - name: re5nardo/lop-db-migrate
   newName: re5nardo/lop-db-migrate
-  newTag: 8042c38
+  newTag: "1920999"
 - name: re5nardo/matchmaking-server
   newName: re5nardo/matchmaking-server
   newTag: 45aa9d3
