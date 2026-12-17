@@ -7,13 +7,13 @@ resources:
 images:
 - name: re5nardo/lobby-server
   newName: re5nardo/lobby-server
-  newTag: 8042c38
+  newTag: 99f7ff4
 - name: re5nardo/lop-db-migrate
   newName: re5nardo/lop-db-migrate
-  newTag: "1920999"
+  newTag: 99f7ff4
 - name: re5nardo/matchmaking-server
   newName: re5nardo/matchmaking-server
-  newTag: 45aa9d3
+  newTag: 99f7ff4
 - name: re5nardo/room-server
   newName: re5nardo/room-server
   newTag: 99f7ff4
