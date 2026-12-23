@@ -9,7 +9,7 @@ images:
   newTag: 99f7ff4
 - name: re5nardo/lop-db-migrate
   newName: re5nardo/lop-db-migrate
-  newTag: 99f7ff4
+  newTag: dbbf32f
 - name: re5nardo/matchmaking-server
   newName: re5nardo/matchmaking-server
   newTag: a67ba5f
